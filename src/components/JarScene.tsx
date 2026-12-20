@@ -276,16 +276,6 @@ function useLabelTextures() {
   return texture;
 }
 
-const GLASS = {
-  color: "#f2fff6",
-  transparent: true,
-  opacity: 0.2,
-  roughness: 0.04,
-  clearcoat: 1,
-  clearcoatRoughness: 0.05,
-  depthWrite: false,
-} as const;
-
 type Pose = { x: number; y: number; ry: number; rz: number; rx: number; s: number };
 
 // One pose per chapter of the scroll story; x is a side (-1 left, 1 right).
@@ -549,23 +539,6 @@ function Jar({ progress, onReady }: { progress: RefObject<number>; onReady: () =
           ) : null}
         </group>
       </group>
-      {/* Still-life props from the brand photo: glass panes behind the jar and glass spheres at its foot. */}
-      <mesh position={[0.75, 0.15, -1.3]} rotation={[0, -0.25, 0]}>
-        <boxGeometry args={[2.1, 2.9, 0.07]} />
-        <meshPhysicalMaterial {...GLASS} />
-      </mesh>
-      <mesh position={[-1.05, -0.55, -1.7]} rotation={[0, 0.3, 0]}>
-        <boxGeometry args={[1.5, 1.9, 0.07]} />
-        <meshPhysicalMaterial {...GLASS} />
-      </mesh>
-      <mesh position={[-1.45, -1.24, 0.35]}>
-        <sphereGeometry args={[0.3, 48, 32]} />
-        <meshPhysicalMaterial {...GLASS} opacity={0.38} />
-      </mesh>
-      <mesh position={[1.5, -1.36, 0.6]}>
-        <sphereGeometry args={[0.18, 48, 32]} />
-        <meshPhysicalMaterial {...GLASS} opacity={0.38} />
-      </mesh>
       <instancedMesh ref={capsules} args={[undefined, undefined, CAPSULES]}>
         <capsuleGeometry args={[0.055, 0.17, 6, 14]} />
         <meshStandardMaterial color="#cdbb86" roughness={0.3} />
