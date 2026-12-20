@@ -32,3 +32,4 @@ use the editor.
 ## Project rules
 
 - The home page's 3D jar is a three.js scene (React Three Fiber) in `src/components/JarScene.tsx`, loaded with `React.lazy` behind `<ClientOnly>` and driven by a scroll-progress ref. Why: the page is server-rendered and three.js must never be imported on the server; per-frame state stays in refs to avoid re-renders.
+- The scroll story in `JarScene.tsx` opens with an unboxing: the mint tube's sleeve and base are children of the jar group and move by an eased `unbox` ref (first `UNBOX_END` share of scroll progress). Why: the tube must share the jar's rotation so the jar never clips through it.
