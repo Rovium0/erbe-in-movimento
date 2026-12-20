@@ -1,9 +1,9 @@
 import { ClientOnly, createFileRoute } from "@tanstack/react-router";
 import { lazy, Suspense, useEffect, useRef, type ReactNode } from "react";
 
-import plantAsset from "@/assets/rhodiola-plant-alpine.jpg.asset.json";
 import stillLifeAsset from "@/assets/rhodiola-rosea-still-life.png.asset.json";
 import { BrandMark } from "@/components/BrandMark";
+import { MountainOrigin } from "@/components/MountainOrigin";
 
 const JarScene = lazy(() => import("@/components/JarScene"));
 
@@ -104,7 +104,7 @@ function Index() {
               La rodiola
             </a>
             <a href="#pianta" className="transition-colors hover:text-gold-deep">
-              La pianta
+              L’origine
             </a>
             <a href="#prodotto" className="transition-colors hover:text-gold-deep">
               Scheda prodotto
@@ -183,44 +183,7 @@ function Index() {
           </div>
         </div>
 
-        <section id="pianta" className="relative z-10 bg-emerald-deep text-cream">
-          <div className="mx-auto grid max-w-6xl gap-12 px-5 py-20 md:grid-cols-2 md:items-center md:gap-20 md:px-12 md:py-32">
-            <img
-              src={plantAsset.url}
-              alt="Pianta di Rhodiola rosea in fiore tra le rocce di un pendio alpino"
-              width={1152}
-              height={1440}
-              loading="lazy"
-              className="aspect-[4/5] w-full rounded-lg object-cover"
-            />
-            <div>
-              <p className="mb-4 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-gold">
-                <span className="h-px w-8 bg-gold" />
-                La pianta
-              </p>
-              <h2 className="text-4xl leading-none md:text-6xl">Cresce dove fa freddo</h2>
-              <p className="mt-6 text-base leading-relaxed text-cream/75 md:text-lg">
-                La Rhodiola rosea vive tra le rocce delle regioni fredde e montane d’Europa e
-                d’Asia. La chiamano radice d’oro; la sua radice, appena tagliata, profuma di rosa:
-                da qui il nome.
-              </p>
-              <ul className="mt-10 grid gap-6 border-t border-cream/15 pt-8 sm:grid-cols-3">
-                {[
-                  ["Famiglia", "Crassulacee"],
-                  ["Parte usata", "Radice"],
-                  ["Fioritura", "Fiori gialli a ombrella"],
-                ].map(([label, value]) => (
-                  <li key={label}>
-                    <span className="block text-xs font-bold uppercase tracking-[0.2em] text-gold">
-                      {label}
-                    </span>
-                    <span className="mt-2 block font-display text-2xl">{value}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </section>
+        <MountainOrigin />
 
         <section id="prodotto" className="relative z-10 bg-card">
           <div className="mx-auto grid max-w-6xl gap-12 px-5 py-20 md:grid-cols-2 md:items-center md:gap-20 md:px-12 md:py-32">
