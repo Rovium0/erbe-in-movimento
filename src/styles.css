@@ -82,42 +82,42 @@
 
 :root {
   --radius: 0.25rem;
-  --background: oklch(0.955 0.012 95);
+  --background: oklch(0.85 0.045 152);
   --foreground: oklch(0.27 0.045 172);
-  --card: oklch(0.975 0.01 95);
+  --card: oklch(0.91 0.05 165);
   --card-foreground: oklch(0.27 0.045 172);
   --popover: var(--card);
   --popover-foreground: var(--card-foreground);
   --primary: oklch(0.33 0.055 172);
   --primary-foreground: oklch(0.955 0.025 92);
-  --secondary: oklch(0.91 0.02 95);
+  --secondary: oklch(0.8 0.05 152);
   --secondary-foreground: oklch(0.27 0.045 172);
-  --muted: oklch(0.92 0.015 95);
-  --muted-foreground: oklch(0.44 0.035 172);
+  --muted: oklch(0.81 0.045 152);
+  --muted-foreground: oklch(0.36 0.045 172);
   --accent: oklch(0.8 0.1 88);
   --accent-foreground: oklch(0.25 0.045 172);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.85 0.025 95);
-  --input: oklch(0.85 0.025 95);
+  --border: oklch(0.74 0.05 152);
+  --input: oklch(0.74 0.05 152);
   --ring: oklch(0.68 0.11 85);
-  /* Brand: the jar's emerald, its gold cap and the cream of its lettering */
+  /* Brand: sage and mint from the still-life photo, the jar's emerald, its gold cap, cream lettering */
   --emerald-deep: oklch(0.24 0.045 172);
   --gold: oklch(0.8 0.1 88);
-  --gold-deep: oklch(0.56 0.1 82);
+  --gold-deep: oklch(0.42 0.085 80);
   --cream: oklch(0.955 0.025 92);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
   --chart-4: oklch(0.828 0.189 84.429);
   --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.975 0.01 95);
+  --sidebar: oklch(0.91 0.05 165);
   --sidebar-foreground: oklch(0.27 0.045 172);
   --sidebar-primary: oklch(0.33 0.055 172);
   --sidebar-primary-foreground: oklch(0.955 0.025 92);
-  --sidebar-accent: oklch(0.91 0.02 95);
+  --sidebar-accent: oklch(0.8 0.05 152);
   --sidebar-accent-foreground: oklch(0.27 0.045 172);
-  --sidebar-border: oklch(0.85 0.025 95);
+  --sidebar-border: oklch(0.74 0.05 152);
   --sidebar-ring: oklch(0.68 0.11 85);
 }
 

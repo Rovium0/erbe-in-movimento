@@ -2,7 +2,7 @@ import { ClientOnly, createFileRoute } from "@tanstack/react-router";
 import { lazy, Suspense, useEffect, useRef, type ReactNode } from "react";
 
 import plantAsset from "@/assets/rhodiola-plant-alpine.jpg.asset.json";
-import jarAsset from "@/assets/rhodiola-rosea-premium.jpg.asset.json";
+import stillLifeAsset from "@/assets/rhodiola-rosea-still-life.png.asset.json";
 import { BrandMark } from "@/components/BrandMark";
 
 const JarScene = lazy(() => import("@/components/JarScene"));
@@ -222,7 +222,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="prodotto" className="relative z-10 bg-background">
+        <section id="prodotto" className="relative z-10 bg-card">
           <div className="mx-auto grid max-w-6xl gap-12 px-5 py-20 md:grid-cols-2 md:items-center md:gap-20 md:px-12 md:py-32">
             <div>
               <p className="mb-4 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-gold-deep">
@@ -252,12 +252,12 @@ function Index() {
               </p>
             </div>
             <img
-              src={jarAsset.url}
-              alt="Flacone verde con tappo dorato di Rhodiola Rosea Premium, Erboristeria L'Erbario"
+              src={stillLifeAsset.url}
+              alt="Astuccio verde menta e flacone verde scuro di Rhodiola Rosea Premium tra felci, fiori e lastre di vetro"
               width={1024}
-              height={1024}
+              height={1536}
               loading="lazy"
-              className="w-full rounded-lg"
+              className="aspect-[2/3] w-full rounded-lg object-cover"
             />
           </div>
         </section>
