@@ -7,3 +7,4 @@
 - [x] Mountain chapter: Altai origin above 3,000 m with the scroll effect
 - [ ] Cart and checkout — waiting for the user to choose how to sell (Shopify setup was skipped)
 - [ ] Price and daily dose for the product sheet — waiting for the user's real values
+- [x] Shop story section at the bottom: physical shop since 1993, address, hours, phone (hours/contacts from public listings, awaiting user confirmation)

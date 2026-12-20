@@ -109,6 +109,9 @@ function Index() {
             <a href="#prodotto" className="transition-colors hover:text-gold-deep">
               Scheda prodotto
             </a>
+            <a href="#storia" className="transition-colors hover:text-gold-deep">
+              La nostra storia
+            </a>
           </nav>
         </div>
       </header>
@@ -224,6 +227,75 @@ function Index() {
             />
           </div>
         </section>
+
+        <section id="storia" className="relative z-10 bg-background">
+          <div className="mx-auto grid max-w-6xl gap-12 px-5 py-20 md:grid-cols-[auto_minmax(0,1fr)] md:gap-20 md:px-12 md:py-32">
+            <div>
+              <p className="mb-4 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-gold-deep">
+                <span className="h-px w-8 bg-gold-deep" />
+                La nostra storia
+              </p>
+              <p className="font-display text-[7rem] leading-none lining-nums text-emerald-deep md:text-[12rem]">
+                1993
+              </p>
+              <p className="mt-4 text-sm text-muted-foreground">Un negozio vero, da allora.</p>
+            </div>
+            <div className="min-w-0 md:pt-10">
+              <h2 className="text-4xl leading-none md:text-6xl">
+                Cambiano le generazioni, l’animo resta uguale
+              </h2>
+              <div className="mt-8 max-w-xl space-y-4 leading-relaxed text-muted-foreground">
+                <p>
+                  Prima di essere un sito, L’Erbario è un negozio: una porta che si apre, un banco,
+                  qualcuno che ti ascolta. Siamo a Piamborno, in Valle Camonica, dal 1993.
+                </p>
+                <p>
+                  In questi anni il negozio è passato di mano, da una generazione all’altra. Sono
+                  cambiati i volti dietro al banco, non il modo di lavorare: ascoltare prima di
+                  consigliare, e scegliere ogni prodotto come lo sceglieremmo per noi.
+                </p>
+                <p>
+                  Quello che trovi qui online è lo stesso che trovi sui nostri scaffali. Se passi in
+                  valle, vieni a trovarci.
+                </p>
+              </div>
+              <dl className="mt-10 grid gap-6 border-t border-border pt-8 text-sm sm:grid-cols-3">
+                <div>
+                  <dt className="text-xs font-bold uppercase tracking-[0.18em] text-gold-deep">
+                    Dove siamo
+                  </dt>
+                  <dd className="mt-2 leading-relaxed">
+                    Via Nazionale 160
+                    <br />
+                    25052 Piamborno (BS)
+                  </dd>
+                </div>
+                <div>
+                  <dt className="text-xs font-bold uppercase tracking-[0.18em] text-gold-deep">
+                    Orari
+                  </dt>
+                  <dd className="mt-2 leading-relaxed">
+                    Lunedì 15–19
+                    <br />
+                    Mar–Sab 9–12 e 15–19
+                    <br />
+                    Domenica chiuso
+                  </dd>
+                </div>
+                <div>
+                  <dt className="text-xs font-bold uppercase tracking-[0.18em] text-gold-deep">
+                    Telefono
+                  </dt>
+                  <dd className="mt-2">
+                    <a href="tel:+390364361111" className="underline-offset-4 hover:underline">
+                      0364 361111
+                    </a>
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </section>
       </main>
 
       <footer className="relative z-10 bg-emerald-deep text-cream">
@@ -231,6 +303,9 @@ function Index() {
           <BrandMark className="h-10 text-gold" />
           <p className="font-display text-2xl tracking-wide">ERBORISTERIA L’ERBARIO</p>
           <p className="text-xs text-cream/60">Integratori alimentari dalla tradizione erboristica.</p>
+          <p className="text-xs text-cream/60">
+            Erboristeria L’Erbario di Morandini Fabrizia · Piamborno (BS) · dal 1993
+          </p>
         </div>
       </footer>
     </div>
