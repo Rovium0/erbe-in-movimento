@@ -1,4 +1,4 @@
-import { ContactShadows, Environment, Lightformer } from "@react-three/drei";
+import { Environment, Lightformer } from "@react-three/drei";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { useEffect, useMemo, useRef, useState, type RefObject } from "react";
 import * as THREE from "three";
@@ -543,15 +543,6 @@ function Jar({ progress, onReady }: { progress: RefObject<number>; onReady: () =
         <capsuleGeometry args={[0.055, 0.17, 6, 14]} />
         <meshStandardMaterial color="#cdbb86" roughness={0.3} />
       </instancedMesh>
-      <ContactShadows
-        position={[0, -1.72, 0]}
-        opacity={0.32}
-        scale={7}
-        blur={2.6}
-        far={3.5}
-        resolution={256}
-        color="#12332c"
-      />
     </group>
   );
 }
