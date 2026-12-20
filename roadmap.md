@@ -1,0 +1,7 @@
+# Roadmap
+
+- [x] Home page with the 3D jar that turns while scrolling
+- [x] Use the uploaded jar photo and its label details
+- [x] Replace the provisional mark with the uploaded logo (header, footer, jar label, browser tab icon)
+- [ ] Cart and checkout — waiting for the user to choose how to sell (Shopify setup was skipped)
+- [ ] Price and daily dose for the product sheet — waiting for the user's real values

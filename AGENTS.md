@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- The home page's 3D jar is a three.js scene (React Three Fiber) in `src/components/JarScene.tsx`, loaded with `React.lazy` behind `<ClientOnly>` and driven by a scroll-progress ref. Why: the page is server-rendered and three.js must never be imported on the server; per-frame state stays in refs to avoid re-renders.
