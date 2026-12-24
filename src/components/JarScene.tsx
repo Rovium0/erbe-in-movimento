@@ -155,19 +155,6 @@ function drawLabel(logo: HTMLCanvasElement | null): HTMLCanvasElement {
   ctx.font = `italic 500 48px ${SERIF}`;
   ctx.fillText("Integratore alimentare", cx, 1376);
 
-  // Back of the jar sits on the texture seam, so it is drawn at both ends.
-  for (const bx of [0, LABEL_W]) {
-    drawOrnament(ctx, logo, bx, 480, 460);
-    ctx.fillStyle = CREAM;
-    ctx.font = `italic 500 92px ${SERIF}`;
-    ctx.fillText("Rhodiola rosea L.", bx, 720);
-    ctx.fillStyle = GOLD;
-    ctx.fillRect(bx - 50, 770, 100, 4);
-    ctx.fillStyle = CREAM;
-    ctx.font = `400 40px ${SANS}`;
-    ctx.fillText("Radice · estratto secco titolato", bx, 850);
-    ctx.fillText("5% rosavine totali · 1,8% salidroside", bx, 904);
-  }
   return canvas;
 }
 
@@ -279,11 +266,12 @@ function useLabelTextures() {
 type Pose = { x: number; y: number; ry: number; rz: number; rx: number; s: number };
 
 // One pose per chapter of the scroll story; x is a side (-1 left, 1 right).
+// ry stays within about half a radian of the front: the back of the jar is blank and never shown.
 const POSES: Pose[] = [
   { x: 1, y: -0.1, ry: -0.3, rz: 0, rx: 0, s: 0.84 },
-  { x: -1, y: 0, ry: Math.PI + 0.35, rz: 0.1, rx: 0.05, s: 1.05 },
-  { x: 1, y: 0.05, ry: Math.PI * 2 - 0.3, rz: -0.12, rx: 0.12, s: 1.06 },
-  { x: -1, y: 0, ry: Math.PI * 2 + 0.4, rz: 0.06, rx: 0.28, s: 1.02 },
+  { x: -1, y: 0, ry: 0.45, rz: 0.1, rx: 0.05, s: 1.05 },
+  { x: 1, y: 0.05, ry: -0.4, rz: -0.12, rx: 0.12, s: 1.06 },
+  { x: -1, y: 0, ry: 0.4, rz: 0.06, rx: 0.28, s: 1.02 },
 ];
 
 function poseAt(progress: number): Pose {
